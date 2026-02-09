@@ -1,0 +1,23 @@
+<html>
+	<head>
+		<title>Task 3</title>
+	</head>
+	<body>
+		<button onclick="box()">Click</button>
+	</body>
+	<script>
+		function box(){
+			let name=prompt("Plz enter Your Name");
+			if(name == ""){
+				alert("Enter Your Name!!");
+			}else{
+				let sure=confirm(name + " is your Name.");
+				if(sure){
+					alert("Welcome "+ name);
+				}else{
+					alert("Plz Renter Your Name");
+				}
+			}
+		}
+	</script>
+</html>

@@ -1,0 +1,26 @@
+<html>
+	<head>
+		<title>Task 4</title>
+	</head>
+	<body>
+		<h5>Enter The Number:
+		<input type="text" pattern="[0-9]+" id="Num1" placeholder="Enter The Number">
+		<button onclick="pop_up()">Submit</button>
+	</body>
+	<script>
+		function pop_up(){
+			let typed = document.getElementById("Num1").value;
+			if(typed==""){
+				alert("Plz Enter Number")
+			}else if(typed==0){
+				alert("You Entered zero ")
+			}else if(typed%2==0){
+				alert("You Entered Odd Number")	
+			}else if(typed%2!=0){
+				alert("You Entered Even Number")	
+			}else{
+				alert("Plz Enter Number")
+			}
+		}
+	</script>
+</html>

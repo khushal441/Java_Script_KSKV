@@ -1,0 +1,25 @@
+<html>
+	<head>
+		<title>Task 8</title>
+	</head>
+	<body>
+		<h3>Here You Can Calculate Circumfrance and Area of circle</h3>
+		<h5>Enter Radius Of circle:
+		<input type="number" id="circle">
+		<button onclick="calc()">Calculate</button>
+	</body>
+	<script>
+		function calc(){
+			let radius = document.getElementById("circle").value
+			//oprations
+			let area = 3.14*radius*radius;
+			let parigh = 2*3.14*radius;
+			
+			alert("Area of Circle = "+ area+
+			"Circumfrance of Circle ="+ parigh
+			);
+			
+			
+		}
+	</script>
+</html>

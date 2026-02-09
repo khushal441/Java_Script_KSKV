@@ -1,0 +1,67 @@
+<html>
+<head>
+    <title>Task 7</title>
+	<!-- <style> -->
+		<!-- div{ -->
+			<!-- display:block; -->
+			<!-- justify-content:center; -->
+			
+			
+		<!-- } -->
+		<!-- button{ -->
+			<!-- background-color:gray; -->
+			<!-- border-color:black; -->
+			<!-- border-radius:50px; -->
+			<!-- font-size:22px; -->
+			<!-- margin:10px; -->
+			<!-- padding:5px; -->
+		<!-- } -->
+		<!-- h5{ -->
+			<!-- font-family:Arial; -->
+		<!-- } -->
+		<!-- h4{ -->
+			<!-- color:black; -->
+			<!-- width:10%; -->
+		<!-- } -->
+	<!-- </style> -->
+</head>
+
+<body>
+	<div>
+    <h5>Enter the lenght of First Side :</h5>
+    <input type="number" id="Num1" placeholder="In CMs">
+    <h5>Enter the lenght of Second Side :</h5>
+    <input type="number" id="Num2" placeholder="In CMs">
+	<h5>Enter the lenght of Third Side :</h5>
+    <input type="number" id="Num3" placeholder="In CMs"><br><br>
+	<button onclick="reset();col();">Click me</button>
+	<h4 id="RA">Right-Angled</h4>
+	<h4 id="Eq">Equilateral</h4>
+	<h4 id="Sl">Scelene</h4>
+	</div>
+</body>
+	<script>
+		let Right = document.getElementById("RA");
+		let Equ = document.getElementById("Eq");
+		let sce = document.getElementById("Sl");
+		function col(){
+			let a = Number(document.getElementById("Num1").value);
+			let b = Number(document.getElementById("Num2").value);
+			let c = Number(document.getElementById("Num3").value);
+			
+			if( ((a*a)+(b*b)==(c*c)) || ((a*a)+(c*c)==(b*b)) || ((c*c)+(b*b)==(a*a)) ){
+				Right.style.color='#ff7b00';
+			}else if((a==b) && (b==c)){
+				Equ.style.color="#00ff66";
+			}else{
+				sce.style.color="#ae00ff";
+			}
+		}
+		function reset(){
+				Right.style.color='black';
+				Equ.style.color='black';
+				sce.style.color='black';
+			
+		}
+	</script>
+	</html>

@@ -1,0 +1,41 @@
+<html>
+	<head>
+		<title>Task 9</title>
+	</head>
+	<body>
+		<h5>Enter First Number -></h5>
+		<input type="number" id="Num1">
+		<h5>Enter Second Number -></h5>
+		<input type="number" id="Num2">
+		<h5>Enter Third Number -></h5>
+		<input type="number" id="Num3"><br><br>
+		<button onclick="large()">Submit</button><br><br>
+		<h4 id="answer">  </h4>
+	</body>
+	<script>
+	function large(){
+		n1=document.getElementById("Num1").value;
+		n2=document.getElementById("Num2").value;
+		n3=document.getElementById("Num3").value;
+		if(n1>n2 && n1>n3){
+			if(n2>n3){
+				alert(" The" + n1 +" is largest and " + n2 + " is Second Largest." )
+			}else{
+				alert(" The" + n1 +" is largest and " + n3 + " is Second Largest." )
+			}
+		}else if(n2>n1 && n2>n3){
+			if(n1>n3){
+				alert(" The" + n2 +" is largest and " + n1 + " is Second Largest.")
+			}else{
+				alert(" The" + n2 +" is largest and " + n3 + " is Second Largest.")
+			}
+		}else{
+			if(n1>n2){
+				alert(" The" + n3 +" is largest and " + n1 + " is Second Largest.")
+			}else{
+				alert(" The" + n3 +" is largest and " + n2 + " is Second Largest.")
+			}
+		}
+	}
+	</script>
+</html>

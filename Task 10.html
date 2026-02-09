@@ -1,0 +1,75 @@
+<html>
+	<head>
+		<title>Task 10</title>
+	</head>
+	<body id="color">
+		<form id="Student">
+			<!-- Student Details -->
+			<h5>Enter Your Name ->
+			<input type="text" id="name" required> <br>
+			<h5>Enter Your Roll No. ->
+			<input type="number" id="rollno." required>
+			
+			<!-- Marks -->
+			<h4><-- Enter Your  Marks Here --></h4>
+			<h5>Maths:
+			<input type="number" Id="Maths" required>
+			<h5>English:
+			<input type="number" Id="English" required>
+			<h5>Science:
+			<input type="number" Id="Science" required>
+			<h5>Hindi:
+			<input type="number" Id="Hindi" required>
+			<h5>S.S.T.:
+			<input type="number" Id="SST" required>
+			<h5>Computer:
+			<input type="number" Id="Computer" required>
+			
+			<button type="button" id="submit" onclick="result()">submit</button>
+			<button id="reset" >Reset</button>
+		</form>
+		<h5 id="Total">result </h5>
+	</body>
+	<script>
+		function result(){
+			// All sub Marks in variable
+			let sub1=Number(document.getElementById("Maths").value);
+			let sub2=Number(document.getElementById("English").value);
+			let sub3=Number(document.getElementById("Science").value);
+			let sub4=Number(document.getElementById("Hindi").value);
+			let sub5=Number(document.getElementById("SST").value);
+			let sub6=Number(document.getElementById("Computer").value);
+			let show=document.getElementById("Total");
+			let col=document.getElementById("color");
+			// Operation
+			let total=(sub1+sub2+sub3+sub4+sub5+sub6);
+			let percentage=((total/600)*100);
+			if(sub1>=33 && sub2>=33 && sub3>=33 && sub4>=33 && sub5>=33 && sub6>=33){
+				if(percentage>=90){
+					show.innernumber='You Got A1 Grade with '+ percentage + '% .';
+					col.style.backgroundColor = "yellow";
+				}
+				else if(percentage>=80 || percentage<90){
+					show.innernumber='You Got A2 Grade with '+ percentage + '% .';
+					col.style.backgroundColor = "green";
+				}
+				else if(percentage>=60 || percentage<80){
+					show.innernumber='You Got B Grade with '+ percentage + '% .';
+					col.style.backgroundColor = "green";
+				}
+				else if(percentage>=40 || percentage<60){
+					show.innernumber='You Got C Grade with '+ percentage + '% .';
+					col.style.backgroundColor = "green";
+				}
+				else{
+					show.innernumber='You Got D Grade with '+ percentage + '% .';
+					col.style.backgroundColor = "green";
+				}
+			}else{
+				show.innernumber='You Are Fail';
+				col.style.backgroundColor = "red";
+			}
+			
+		}
+	</script>
+</html>

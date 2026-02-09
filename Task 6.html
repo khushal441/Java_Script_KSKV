@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title>Task 6</title>
+</head>
+
+<body>
+    <h5>Enter First Number:</h5>
+    <input type="number" id="Num1">
+
+    <h5>Enter Second Number:</h5>
+    <input type="number" id="Num2"><br><br>
+
+    <button onclick="add()">+</button>
+    <button onclick="sub()">-</button>
+    <button onclick="mul()">*</button>
+    <button onclick="div()">/</button>
+    <button onclick="mod()">%</button>
+
+    <h3 id="answer">Answer</h3>
+
+    <script>
+        let n1, n2, ans;
+
+        function getValues() {
+            n1 = Number(document.getElementById("Num1").value);
+            n2 = Number(document.getElementById("Num2").value);
+            ans = document.getElementById("answer");
+        }
+
+        function add() {
+            getValues();
+            ans.innerText = n1 + " + " + n2 + " = " + (n1 + n2);
+        }
+
+        function sub() {
+            getValues();
+            ans.innerText = n1 + " - " + n2 + " = " + (n1 - n2);
+        }
+
+        function mul() {
+            getValues();
+            ans.innerText = n1 + " * " + n2 + " = " + (n1 * n2);
+        }
+
+        function div() {
+            getValues();
+            ans.innerText = n1 + " / " + n2 + " = " + (n1 / n2);
+        }
+
+        function mod() {
+            getValues();
+            ans.innerText = n1 + " % " + n2 + " = " + (n1 % n2);
+        }
+    </script>
+</body>
+</html>
